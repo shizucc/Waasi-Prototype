@@ -1,0 +1,6 @@
+{
+  "name": "Waasi Digital",
+  "description": "Waasi Digital - Your Sales Machine. Studio kreatif yang membantu pertumbuhan bisnis & brand Anda melalui optimasi media sosial, manajemen e-commerce, dan web development premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

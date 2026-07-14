@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Be Vietnam Pro", sans-serif;
+  
+  --color-primary-fixed-dim: #f1c100;
+  --color-on-tertiary-fixed: #1b1b1c;
+  --color-on-secondary: #313030;
+  --color-inverse-primary: #745b00;
+  --color-on-tertiary: #303030;
+  --color-on-surface-variant: #d2c5ab;
+  --color-on-secondary-container: #bab8b7;
+  --color-error-container: #93000a;
+  --color-surface: #121414;
+  --color-surface-container-highest: #333535;
+  --color-surface-dim: #121414;
+  --color-secondary-fixed: #e5e2e1;
+  --color-surface-tint: #f1c100;
+  --color-surface-container-lowest: #0c0f0f;
+  --color-primary-fixed: #ffe08b;
+  --color-inverse-on-surface: #2f3131;
+  --color-on-primary-fixed: #241a00;
+  --color-surface-container-low: #1a1c1c;
+  --color-on-primary-container: #6f5700;
+  --color-surface-bright: #38393a;
+  --color-secondary-fixed-dim: #c8c6c5;
+  --color-primary-container: #ffcc00;
+  --color-surface-variant: #333535;
+  --color-outline: #9a9078;
+  --color-inverse-surface: #e2e2e2;
+  --color-outline-variant: #4e4632;
+  --color-on-tertiary-fixed-variant: #474746;
+  --color-secondary-container: #4a4949;
+  --color-primary: #ffedc3;
+  --color-tertiary-fixed: #e5e2e1;
+  --color-surface-container-high: #282a2b;
+  --color-secondary: #c8c6c5;
+  --color-tertiary-fixed-dim: #c8c6c5;
+  --color-on-background: #e2e2e2;
+  --color-on-secondary-fixed-variant: #474646;
+  --color-on-primary-fixed-variant: #584400;
+  --color-background: #121414;
+  --color-on-primary: #3d2f00;
+  --color-error: #ffb4ab;
+  --color-on-secondary-fixed: #1c1b1b;
+  --color-on-tertiary-container: #5a5a59;
+  --color-on-error: #690005;
+  --color-tertiary-container: #d4d1d1;
+  --color-tertiary: #f0eded;
+  --color-on-error-container: #ffdad6;
+  --color-surface-container: #1e2020;
+  --color-on-surface: #e2e2e2;
+}
+
+@layer utilities {
+  .pattern-bg {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239a9078' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  .glow-hover:hover {
+    box-shadow: 0 0 20px rgba(241, 193, 0, 0.15);
+  }
+}
